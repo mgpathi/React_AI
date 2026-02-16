@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../../Node_Js/node-mongo-demo"
+		},
+		{
+			"path": "../../Angular/Zibby"
+		}
+	],
+	"settings": {
+		"java.configuration.updateBuildConfiguration": "interactive"
+	}
+}
